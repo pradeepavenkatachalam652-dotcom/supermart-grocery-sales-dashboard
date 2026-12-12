@@ -23,7 +23,7 @@ This dashboard analyzes grocery retail sales, profit, discounting, category perf
 - **Average Discount** = Mean of `Discount` across orders (`22.68%` overall)
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/dashboard.png)
 
 ## 6. Key findings
 1. **Steady multi-year growth from 2015 to 2018:** Annual sales rose from `29,75,599` in 2015 (`7,52,529.11` profit) to `31,31,959` in 2016 (`7,97,192.99` profit), `38,71,912` in 2017 (`9,53,216.22` profit), and `49,77,512` in 2018 (`12,44,182.88` profit), peaking in September 2018 (`7,05,680` sales and `1,76,698.83` profit across 459 orders).
